@@ -8,7 +8,7 @@
   },
   "dependencies": {
     "@net-mesh/browser": "0.49.0",
-    "three": "0.187.0"
+    "three": "0.188.0"
   },
   "devDependencies": {
     "esbuild": "^0.28.2"
